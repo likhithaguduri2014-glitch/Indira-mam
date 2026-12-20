@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday, Indira Ma'am",
+  "description": "An interactive birthday surprise keepsake webpage with memories, wishes, and a personalizable letter for Indira Ma'am.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
